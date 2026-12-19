@@ -22,7 +22,7 @@
 <a href="https://wa.me/201012483920?text=Hello%20Youssef%2C%20I'm%20interested%20in%20your%20services">
   <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
 </a>
-<a href="https://screenshot-perfect-pixel-646.lovable.app/#contact">
+<a href="https://myprotofolio-theta.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
 </a>
 <a href="https://drive.google.com/file/d/1iBeb9EZxB9jAoEWZsv-QuScIisORp5qc/view?usp=sharing">
@@ -293,7 +293,7 @@ I enjoy turning ideas into real-world applications and continuously improving my
 &nbsp; • &nbsp;
 <a href="https://www.linkedin.com/in/youssef-hussien-41a861342/">LinkedIn</a>
 &nbsp; • &nbsp;
-<a href="https://screenshot-perfect-pixel-646.lovable.app/#contact">Portfolio</a>
+<a href="https://myprotofolio-theta.vercel.app/">Portfolio</a>
 &nbsp; • &nbsp;
 <a href="https://drive.google.com/file/d/1iBeb9EZxB9jAoEWZsv-QuScIisORp5qc/view?usp=sharing">CV</a>
 
